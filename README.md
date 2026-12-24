@@ -4,7 +4,7 @@
 # Estimating consumer reliance on basal food sources using bulk stable isotopes
 
 <!-- badges: start -->
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25590331.svg)](https://doi.org/10.5281/zenodo.25590331)
 <!-- badges: end -->
 
 This repository contains the code for the online material of the paper
